@@ -13,3 +13,7 @@ link to each file, so finished graphics are pushed here and scheduled from
 
 The source files and captions live in the private `reclaimcowebsite` repo,
 under `instagram/`. Don't host social images on reclaimco.com.au.
+
+Every Buffer post points at a file in this repo. Don't attach Google Drive
+links or upload media to Buffer by hand: Drive download links break, and
+hand uploads leave no copy here. Name new files `YYYYMMDD-short-name.ext`.
